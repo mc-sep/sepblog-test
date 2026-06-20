@@ -1,0 +1,160 @@
+authorinfo:
+  leftTags:
+    - '💻 C++'
+    - '📱 Python'
+    - '📰 HTML'
+    - '✍ Hexo'
+  rightTags:
+    - 'Cloudflare 🎮'
+    - 'Vercel 🖥'
+    - 'Minecraft 🎮'
+    - 'BrawlStars ⭐'
+  image: 'https://blog.mc-sep.top/logo.jpg'
+
+title: Minecraft-Sep
+contentinfo: # 顶部个人信息展示
+  sup: 你好，很高兴认识你👋
+  name: 我叫MC-Sep # 名称
+  title: 是一名学生🎓、博主🖥、OIer💻 # 介绍
+  tip: 追求
+  slogan: 源于<br>热爱而去创造
+  mask:
+    - 优秀的产品
+    - 出色的设计
+    - 高效的编程
+    - 人性化的用户体验
+
+skills: # 根据需求添加
+  title: 技能
+  subtitle: 开启创造力
+  tags:
+    - title: Java
+      color: "#fff"
+      icon: fab fa-java
+    - title: Docker
+      color: "#57b6e6"
+      icon: fab fa-docker
+    - title: Node
+      color: "#333"
+      icon: fab fa-node
+    - title: Vue
+      color: "#b8f0ae"
+      icon: fab fa-vuejs
+    - title: JS
+      color: "#f7cb4f"
+      icon: fab fa-js
+    - title: HTML
+      color: "#e9572b"
+      icon: fab fa-html5
+    - title: Git
+      color: "#df5b40"
+      icon: fab fa-git
+
+careers:
+  title: '生涯'
+  subtitle: '无限进步'
+  items:
+    - school: 'OIer'
+      major: '学习'
+      color: '#357ef5'
+  image: 
+
+personalities:
+  tips: 性格
+  title: 主人公
+  color: "#56a178"
+  type: ENFJ-A
+  image: https://cdn.lightxi.com/cloudreve/uploads/2025/07/31/4jR76Exr_enfj.svg
+  link: https://www.16personalities.com/
+  linkText: 16personalities
+  typeLink: https://www.16personalities.com/ch/esfj-人格
+  typeName: 主人公
+  myphoto: https://blog.xiowo.net/img/avatar.png
+motto:
+  title: 座右铭
+  prefix: 人生能有几回搏，
+  content: 天涯何处无芳草。
+expertise:
+  title: 特长
+  prefix: 数学、英语，IT
+  specialist: 专家
+  content: 学习能力
+  level: MAX+1
+
+game:
+  - title: 游戏爱好
+    img: https://img-baofun.zhhainiao.com/fs/467d6ad2aab9bd0a67807079fc1fbe61.jpg
+    subtitle: Minecraft
+    box_shadow: "0 -69px 203px 11px #04120f inset"
+    # icon_group:
+    #   - https://7.isyangs.cn/66/6738b472ce11f-66.webp
+    #   - https://7.isyangs.cn/66/6738b48045a5b-66.webp
+    tips_left: Java Edition
+    tips_right: ID Minecraft_Sep
+  - title: 游戏爱好
+    img: https://supercell.com/images/1a5b69311180a4a1c374e10556941f05/1681/hero_bg_brawlstars.a385872a.webp
+    subtitle: Brawl Stars
+    box_shadow: "0 -69px 203px 11px #415dc9 inset"
+    tips_right: "ID 8P82V89R2"
+
+likes:
+  - type: like-technology
+    bg: https://solitude.js.org/example.png
+    tips: 关注偏好
+    title: 数理化
+    subtips: 理工男
+  - type: like-music
+    bg: https://cdn.lightxi.com/cloudreve/uploads/2025/07/31/4ee6GcaT_43ed444540c635ee869d58067ece8452.jpg
+    tips: 音乐偏好
+    title: 英文、KTV、Beyond、陈奕迅
+    subtips: 跟 Sep 一起欣赏更多音乐
+    button: true
+    button_text: 更多推荐
+    button_link: https://music.mc-sep.top
+
+tj: # 统计
+  provider: 51la # 值为 51la（51la网站统计）或 custom（自建统计）
+  url: https://umami-api.holyfox.net/ # 需要到51la官网注册自行获取 or 自行搭建 Heo 的 百度统计项目，填写访问地址即可
+  img: https://i.p-i.vip/33/20250725-6883987819a97.webp # 背景
+  desc: 本站采用51la统计
+
+oneself: # 按需填写
+  location: '中国，广东省' # 所在位置
+  birthYear: '2011' # 生日
+  university: '中山市' # 毕业学校
+  major: 'OI' # 专业
+  occupation: '学生' # 职位
+  map: # 你所在位置的地图
+    light: https://s21.ax1x.com/2024/04/13/pFj2Gpn.png # 白天
+    dark: https://s21.ax1x.com/2024/04/13/pFj2tXV.png # 夜晚
+
+#自定义
+cause:
+  tip: 心路历程
+  title: 为什么建站？
+  content:
+    <br>创建这个站的时候，想要就是能够有一个自己能够<b>积累知识、积累兴趣</b>的地方。和他人分享，会让这些成为积累和沉淀。如果能够帮助到更多的人，帮助更多人解决问题，那一定是非常棒的事情。
+    <br>
+    与大多数垂直类的技术博客不同，这里的种类会非常的繁杂，有<b>技能的教程干货</b>、有<b>生活上的吐槽和妙招</b>、有<b>话题上的思考和想法</b>。一般我研究什么、发现了什么都会分享在这里。
+    <br>
+    这些就是创造这个小站的本意，<b>也是我分享生活的方式</b>。有幸能和你相遇在这里，相信我们能共同留下一段美好记忆。
+    <br>
+
+tenyear:
+  tips: 十年之约
+  title: 一个人的寂寞，一群人的狂欢。
+  start: 2024/08/25
+  end: 2034/08/25
+
+award:
+  enable: true
+  description: 感谢赞赏的人，因为你们，让我感受到写博客这件事情能够给你们创造了价值。这会让我在这条路上走得更远。
+  tips: 总金额：¥ {sum}，将全部用于博客的维护和更新。 # 必须带 {sum}，否则无法显示总金额
+rewardList: # 底部捐赠
+  - name: Minecraft-Nul
+    money: 5
+    time: 2023-04-20
+  - name: Serpblog官方团队
+    money: 6.66
+    time: 2023-08-11
+    vip: true

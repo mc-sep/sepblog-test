@@ -1,0 +1,53 @@
+﻿     - name: 颓废市民黄先生 # 友链名称
+       link: https://rengoku.top/    # 友链地址
+       descr: 寻找充实，沉浸现实   # 友链简介
+       avatar: https://rengoku.top/img/avatar.jpg # 显示头像
+       topimg: https://img02.anheyu.com/blogcomment/2024/09/22/66ef87601c462.png # 如果是card模式下，将显示
+       tag: 群友
+       color: vip
+     - name: serverDream   # 友链名称
+       link: https://serverdream.js.cool/    # 友链地址
+       avatar: https://cdn.luogu.com.cn/upload/usericon/332771.png  # 显示头像
+       descr:     # 友链简介
+       tag: 推荐
+       color: blue
+     - name: Serpblog   # 友链名称
+       link: https://serpblog.js.cool/    # 友链地址
+       avatar: https://serpblog.js.cool/image/start.png  # 显示头像
+       descr: MC-Sep&Serverdream   # 友链简介
+       tag: 推荐
+       color: blue
+     - name: Minecraft-Frp   # 友链名称
+       link: https://frpblog1.github.io/    # 友链地址
+       avatar: https://img.zshfoj.com/e791d9fce29774c25cc9d84331c3f2378d23ea765e39b67a2f34b971eba269d2.png  # 显示头像
+       descr: Best friend with Minecraft-Sep    # 友链简介
+     - name: 青桔气球
+       link: https://blog.qjqq.cn/
+       avatar: https://avatar.qjqq.cn/1/6503bb1b7fa1a.webp!avatar
+       descr: 分享网络安全与科技生活
+     - name: 虎了吧唧
+       link: https://blog.hulebaji.me
+       avatar: https://cravatar.cn/avatar/c126bb295caa6f29cbbd32083708cda4?d=identicon
+       descr: 研墨成浆，提笔思量
+       tag: 推荐
+       color: blue
+     - name: LinuxWin🍉
+       link: https://meoblog.pages.dev
+       avatar: https://gcore.jsdelivr.net/gh/LinuxWin232/cdn@main/meo.png
+       descr: 青，取之于蓝，而青于蓝
+     - name: 颓废市民黄先生
+       link: https://rengoku.top/
+       avatar: https://rengoku.top/img/avatar.jpg
+       descr: 寻找充实，沉浸现实
+       tag: 推荐
+       color: blue
+     - name: SCOTT Studio # 友链名称
+       link: https://blog.scott-studio.cn    # 友链地址
+       descr: 不知名前端攻城狮，分享编程经验和技术干货。   # 友链简介
+       avatar: https://blog.scott-studio.cn/uploads/2024/08/new_logo.webp # 显示头像
+       tag: 推荐
+       color: blue
+     - name: Peter
+       link: https://peter267.zeabur.app/
+       avatar: https://blog.scott-studio.cn/uploads/2024/08/peter-logo.jpg
+       descr: 无限进步

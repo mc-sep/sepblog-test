@@ -1,0 +1,258 @@
+title: Sep's Blog
+subtitle: ''
+description: ''
+keywords: null
+author: MCSep							
+language: zh-CN
+timezone: Asia/Shanghai
+url: https://blog.mc-sep.top
+permalink: /post/:title.html
+permalink_defaults: null
+pretty_urls:
+  trailing_index: true
+  trailing_html: true
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: ':lang'
+skip_render: null
+new_post_name: ':title.md'
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: false
+relative_link: false
+future: true
+highlight:
+  enable: true
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
+prismjs:
+  enable: false
+  preprocess: true
+  line_number: true
+  tab_replace: ''
+index_generator:
+  path: ''
+  per_page: 10
+  order_by: '-date'
+default_category: uncategorized
+category_map: null
+tag_map: null
+meta_generator: true
+date_format: YYYY-MM-DD
+time_format: HH:mm:ss
+updated_option: mtime
+per_page: 10
+pagination_dir: page
+include: null
+exclude: null
+ignore: null
+theme: solitude
+deploy:
+  type: git
+  repo: https://github.com/ mc-sep/MC-Sep-Blog.git
+  branch: main
+  message: 'Site updated: {{ now("YYYY-MM-DD HH:mm:ss") }}'
+sitemap:
+  path: sitemap.xml
+  rel: true
+  tags: false
+  categories: false
+admin:
+  username: Minecraft-Sep
+  password_hash: $2a$10$at3wIZt4BeYJBEh75ZvVNeDYRwkbQRxKYdvvQH.jqWCx8qVk6w9JC
+  secret: mcsep-sfdf582d
+algolia:
+  applicationID: KW7OUQ6JUY
+  apiKey: 02efdb8ca161eedf47dfb4040772bed4
+  indexName: blog
+  fields:
+    - title
+    - content
+    - url
+  debug: false
+feed:
+  type: atom
+  path: atom.xml
+  limit: false
+hexo_safego:
+  general:
+    enable: true
+    enable_base64_encode: true
+    enable_target_blank: true
+  security:
+    url_param_name: web
+    html_file_name: go.html
+    ignore_attrs:
+      - data-fancybox
+  scope:
+    apply_containers: null
+    apply_pages: null
+    exclude_pages: null
+  whitelist:
+    domain_whitelist: null
+  appearance:
+    avatar: https://s41.ax1x.com/2025/12/13/pZMrBrT.jpg
+    title: Sep's Blog
+    subtitle: 安全中心
+    darkmode: auto
+    countdowntime: 60
+  debug:
+    enable: false
+hexo_tips:
+  warning:
+    icon: ⚠
+    style:
+      border: '#ffb100'
+      light:
+        background: '#fff8e6'
+      dark:
+        background: '#3d371f'
+  danger:
+    icon: ⛔
+    style:
+      border: '#ff4545'
+      light:
+        background: '#ffeded'
+      dark:
+        background: '#3d2222'
+  tip:
+    icon: 💡
+    style:
+      border: '#409eff'
+      light:
+        background: '#e6f4ff'
+      dark:
+        background: '#1f2f3d'
+  mention:
+    icon: 💬
+    style:
+      border: '#b45fff'
+      light:
+        background: '#f3e6ff'
+      dark:
+        background: '#2f1f3d'
+  recommend:
+    icon: 👍
+    style:
+      border: '#67c23a'
+      light:
+        background: '#e6ffe6'
+      dark:
+        background: '#1f3d1f'
+  note:
+    icon: 📝
+    style:
+      border: '#9e9e9e'
+      light:
+        background: '#f5f5f5'
+      dark:
+        background: '#363636'
+  info:
+    icon: ℹ️
+    style:
+      border: '#03a9f4'
+      light:
+        background: '#e3f2fd'
+      dark:
+        background: '#1f313d'
+  success:
+    icon: ✅
+    style:
+      border: '#4caf50'
+      light:
+        background: '#e8f5e9'
+      dark:
+        background: '#1f3d24'
+  error:
+    icon: ❌
+    style:
+      border: '#f44336'
+      light:
+        background: '#ffebee'
+      dark:
+        background: '#3d1f22'
+  bug:
+    icon: 🐛
+    style:
+      border: '#e91e63'
+      light:
+        background: '#fce4ec'
+      dark:
+        background: '#3d1f2a'
+  todo:
+    icon: 📋
+    style:
+      border: '#9c27b0'
+      light:
+        background: '#f3e5f5'
+      dark:
+        background: '#2f1f3d'
+  example:
+    icon: 🔍
+    style:
+      border: '#ff9800'
+      light:
+        background: '#fff3e0'
+      dark:
+        background: '#3d311f'
+  quote:
+    icon: 💭
+    style:
+      border: '#607d8b'
+      light:
+        background: '#eceff1'
+      dark:
+        background: '#1f292d'
+  link:
+    icon: 🔗
+    style:
+      border: '#3f51b5'
+      light:
+        background: '#e8eaf6'
+      dark:
+        background: '#1f2137'
+  code:
+    icon: 💻
+    style:
+      border: '#616161'
+      light:
+        background: '#fafafa'
+      dark:
+        background: '#363636'
+  update:
+    icon: 🔄
+    style:
+      border: '#009688'
+      light:
+        background: '#e0f2f1'
+      dark:
+        background: '#1f3734'
+  star:
+    icon: ⭐
+    style:
+      border: '#ffd700'
+      light:
+        background: '#fffde7'
+      dark:
+        background: '#3d3a1f'
+  time:
+    icon: ⌛
+    style:
+      border: '#795548'
+      light:
+        background: '#efebe9'
+      dark:
+        background: '#332824'

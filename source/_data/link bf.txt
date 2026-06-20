@@ -1,0 +1,222 @@
+banner_suffix: 
+links:
+  - class_name: 推荐博客 # 分类名称
+    descr: 参与本站开发、提供设计灵感、捐助本站的优秀博主 # 分类简介
+    type: card  # 显示方式，有两种 card / item
+    suffix: 
+    link_list:
+       - name: MC-Sep # 友链名称
+         link: https://blog.mc-sep.top/    # 友链地址
+         descr: 人生能有几回搏，天涯何处无芳草🌟   # 友链简介
+         avatar: https://blog.mc-sep.top/logo.png # 显示头像
+         topimg: https://blog.mc-sep.top/topimg.png
+         tag: Sep
+         color: vip
+     - name: BOBO BLOG # 友链名称
+       link: https://www.soulcloser.com/    # 友链地址
+       descr: 欢迎大家加入进来一起交流学习   # 友链简介
+       avatar: https://bbs.soulcloser.com/uploads/default/original/1X/e58248304b8f571e935412b8775d03b98612c797.png # 显示头像
+       topimg: https://tu.zshfoj.com/i/141
+       tag: 波波
+       color: vip
+     - name: 伍十七
+       link: https://blog.everfu.cn
+       descr: 我是一名正在上大一的前端爱好者,专注于构建优秀的应用程序。
+       avatar: https://ui.everfu.cn/c625e37b3cf9054d92a52ec04ce8abf0.png/avatar
+       topimg: https://s3.qjqq.cn/47/660a7ece07609.webp!color # 如果是card模式下，将显示
+       tag: Efu
+       color: vip
+     - name: 张洪Heo # 友链名称
+       link: https://blog.zhheo.com/    # 友链地址
+       descr: 分享设计与科技生活   # 友链简介
+       avatar: https://bu.dusays.com/2022/12/28/63ac2812183aa.png # 显示头像
+       topimg: https://p.zhheo.com/jpa69F22590681718335705067.png!cover_siteshot # 如果是card模式下，将显示
+       tag: Heo
+       color: vip
+     - name: 颓废市民黄先生 # 友链名称
+       link: https://rengoku.top/    # 友链地址
+       descr: 寻找充实，沉浸现实   # 友链简介
+       avatar: https://rengoku.top/img/avatar.jpg # 显示头像
+       topimg: https://img02.anheyu.com/blogcomment/2024/09/22/66ef87601c462.png # 如果是card模式下，将显示
+       tag: 群友
+       color: vip
+     - name: 南川吟梦
+       link: https://blog.southz.top
+       avatar: https://cravatar.cn/avatar/8418eeff381919776ab9bdb0bf488d5a?d=mm
+       topimg: https://fjh8gsbyo9u00beb.public.blob.vercel-storage.com/ExqEyBX-AxFuhgPw0m5JKOODdUJl5h51CVf2VY.png
+       descr: 川流不息，逐梦无畏
+       tag: 推荐
+       color: vip
+     - name: Cquitra
+       link: https://cquitra.js.cool
+       avatar: https://q1.qlogo.cn/g?b=qq&nk=3698267539&s=100
+       topimg: https://img.zshfoj.com/0856dc70a3d864e1cf94a7eef12b446e075080d33b77dbcf5656d07ebdce0ad5.png
+       descr: 这个人不懒，什么都留下了。
+       tag: 推荐
+       color: vip
+  - class_name: 科技
+    descr: 以科技为主的小伙伴
+    type: item
+    suffix: 
+    link_list:
+     - name: serverDream   # 友链名称
+       link: https://serverdream.js.cool/    # 友链地址
+       avatar: https://cdn.luogu.com.cn/upload/usericon/332771.png  # 显示头像
+       descr:     # 友链简介
+       tag: 推荐
+       color: blue
+     - name: Serpblog   # 友链名称
+       link: https://serpblog.js.cool/    # 友链地址
+       avatar: https://serpblog.js.cool/image/start.png  # 显示头像
+       descr: MC-Sep&Serverdream   # 友链简介
+       tag: 推荐
+       color: blue
+     - name: Minecraft-Frp   # 友链名称
+       link: https://frpblog1.github.io/    # 友链地址
+       avatar: https://img.zshfoj.com/e791d9fce29774c25cc9d84331c3f2378d23ea765e39b67a2f34b971eba269d2.png  # 显示头像
+       descr: Best friend with Minecraft-Sep    # 友链简介
+      # - name: 青桔气球
+        # link: https://blog.qjqq.cn/
+        # avatar: https://avatar.qjqq.cn/1/6503bb1b7fa1a.webp!avatar
+        # descr: 分享网络安全与科技生活
+     - name: 虎了吧唧
+       link: https://blog.hulebaji.me
+       avatar: https://cravatar.cn/avatar/c126bb295caa6f29cbbd32083708cda4?d=identicon
+       descr: 研墨成浆，提笔思量
+       tag: 推荐
+       color: blue
+     - name: isYangs Blog
+       link: https://isyangs.cn
+       avatar: https://7.isyangs.cn/8/655c9835780a0-8.jpg
+       descr: 一个前端Bug构造师的博客
+     - name: HiPeach
+       link: https://blog.opeach.cn
+       avatar: https://npm.elemecdn.com/opicture@1.0.0/main/avatar.webp
+       descr: 妙不可言
+     - name: 静若安然
+       link: https://www.imets.cn
+       avatar: https://www.imets.cn/favicon.ico
+       descr: 一个宁静的世界
+       tag: 推荐
+       color: blue
+     - name: 雾林博客
+       link: https://www.baiwulin.com
+       avatar: https://cravatar.cn/avatar/6069656389d12d0741da383e40f82e8f?s=400
+       descr: 首听未闻曲中意，再听已是曲中人
+     - name: 探人间
+       link: https://www.hydsb0.com
+       avatar: https://bu.dusays.com/2023/07/10/64abbf448d530.jpg
+       descr: 努力吃上更贵的雪糕！
+     - name: 网络一隅／Net`Cornerr
+       link: https://cloud.sd.cn/
+       avatar:  https://ipfs.crossbell.io/ipfs/QmPv8huiCrnyDkGWHCNnd16vrpmZqt2TpVauhDuMv16Cok
+       descr: 愿我的祝福与你同在！
+     - name: 星辰博客
+       link: https://blog.starchen.top
+       avatar: https://blog.starchen.top/favicon.jpg
+       descr: 以热爱之名，点亮技术探索者的漫长岁月！
+     - name: Thun888's Blog
+       link: https://blog.hzchu.top/
+       avatar: https://blog.hzchu.top/img/avatar.webp
+       descr: 夏日当空,心如深渊
+     - name: 桜紺狸の部落阁
+       link: https://www.skira.top
+       avatar: https://www.skira.top/img/lemonsuka.webp
+       descr: 一个闲聊萌新动漫技术交流站
+     - name: LinuxWin🍉
+       link: https://meoblog.pages.dev
+       avatar: https://gcore.jsdelivr.net/gh/LinuxWin232/cdn@main/meo.png
+       descr: 青，取之于蓝，而青于蓝
+     - name: 青稚的空间
+       link: https://blog.linux-qitong.top/
+       avatar: https://blog.linux-qitong.top/img/avatar.jpg
+       descr: 越努力，越幸运.
+     - name: 颓废市民黄先生
+       link: https://rengoku.top/
+       avatar: https://rengoku.top/img/avatar.jpg
+       descr: 寻找充实，沉浸现实
+       tag: 推荐
+       color: blue
+     - name: Peter
+       link: https://peter267.zeabur.app/
+       avatar: https://blog.scott-studio.cn/uploads/2024/08/peter-logo.jpg
+       descr: 无限进步
+     - name: SCOTT Studio # 友链名称
+       link: https://blog.scott-studio.cn    # 友链地址
+       descr: 不知名前端攻城狮，分享编程经验和技术干货。   # 友链简介
+       avatar: https://blog.scott-studio.cn/uploads/2024/08/new_logo.webp # 显示头像
+       tag: 推荐
+       color: blue
+     - name: xyx404
+       link: https://xyx404.github.io/
+       avatar: https://fastly.jsdelivr.net/npm/xyx404blogphoto@1.2.23/avatar.webp
+       descr: 摆烂摆烂！
+
+        
+  - class_name: 生活
+    descr: 以日常为主的小伙伴
+    type: item
+    suffix: 
+    link_list:
+     - name: 伍十七
+       link: https://blog.everfu.cn
+       descr: 我是一名正在上大一的前端爱好者,专注于构建优秀的应用程序。
+       avatar: https://ui.everfu.cn/c625e37b3cf9054d92a52ec04ce8abf0.png/avatar
+       tag: 推荐
+       color: blue
+     - name: 张洪Heo # 友链名称
+       link: https://blog.zhheo.com/    # 友链地址
+       descr: 分享设计与科技生活   # 友链简介
+       avatar: https://bu.dusays.com/2022/12/28/63ac2812183aa.png # 显示头像
+       topimg: https://i.mjj.rip/2024/05/19/fd4c0efb622a8dd2ca0a7f55c65c6f72.png # 如果是card模式下，将显示
+       tag: 推荐
+       color: blue
+      # - name: 网联基地
+       # link: https://www.wubase.com/
+        # descr: 云服务器评测，分享国内外VPS、网站服务器等资讯
+        # avatar: https://s21.ax1x.com/2024/05/16/pknrxxI.png
+     - name: 听闻 All in the game.
+       link: https://www.sangxuesheng.com
+       descr: 一个爱折腾的boy。
+       avatar: https://pic.imgdb.cn/item/5feca8273ffa7d37b3209e66.jpg
+
+  - class_name: 综合性（科技&生活）
+    descr: 以科技&生活为主的小伙伴
+    type: item
+    suffix: 
+    link_list:
+     - name: 南川吟梦
+       link: https://blog.southz.top
+       avatar: https://cravatar.cn/avatar/8418eeff381919776ab9bdb0bf488d5a?d=mm
+       descr: 川流不息，逐梦无畏
+       tag: 推荐
+       color: blue
+     - name: Imz's Blog
+       link: https://blog.imz.me/
+       avatar: https://pic.imgdb.cn/item/66cfd951d9c307b7e96dcfea.webp
+       descr: 仰望星空，脚踏实地。
+     - name: 浩瀚星河
+       link: https://haohanxinghe.com/
+       avatar: https://haohanxinghe.com/assets/images/avatar.jpg
+       descr: 代码，日常，生活
+
+  - class_name: 服务
+    descr: 为本站提供服务的网站
+    type: item
+    suffix: 
+    link_list:
+     - name: 博客大全
+       link: https://daohang.lusongsong.com/
+       descr: 收录独立博客、个人博客、微博、BSP博客、个人网站
+       avatar: https://www.imets.cn/uploads/2024/03/1341495250.png
+       tag: 推荐
+       color: blue
+     - name: 博客录
+       link: https://boke.lu/
+       descr: boke.lu · 博客收录展示平台~
+       avatar: https://www.imets.cn/uploads/2024/03/2815380543.png
+     - name: 笔墨迹
+       link: https://blogscn.fun
+       descr: 致敬还在写博客的我们！
+       avatar: https://photo.xiangming.site/img/blogscn_icon.png
+       

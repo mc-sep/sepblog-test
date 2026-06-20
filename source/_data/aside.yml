@@ -1,0 +1,51 @@
+- name: welcome
+  title: 来访者
+  class: card-welcome
+  id:
+  icon: fas fa-location-dot
+  content_html: |
+    <div class="welcome-original">
+      <span>👋🏻 Hi，我是Sep，欢迎你！</span><br>
+      <span>❓ 如有问题欢迎评论区交流！</span><br>
+      <span>😫 页面异常？尝试<kbd>Ctrl</kbd>+<kbd>F5</kbd></span><br>
+      <span>📧 如需联系我：<a href="mailto:mc-sep@mc-sep.top"><b>发送邮件🚀</b></a></span>
+      <script src="https://keepandroidopen.org/banner.js?size=minimal&animation=on"></script>
+    </div>
+
+      
+
+
+- name: uptime
+  title: 服务状态
+  icon: fas fa-server
+  no_head: true
+  content_html: |
+    <div class="uptime-dashboard">
+      <div class="uptime-header">
+        <div class="uptime-title">
+          <i class="fas fa-chart-line"></i>
+          <span>Live Status</span>
+        </div>
+        <div class="uptime-summary" id="uptimeSummary">
+          <span class="summary-text">Loading...</span>
+        </div>
+      </div>
+      <div class="uptime-services" id="uptimeServices">
+        <!-- 动态内容将由JavaScript填充 -->
+      </div>
+    </div> 
+
+- name: calendar
+  id: card-widget-calendar
+  content_html: |
+    <div id="calendar-area-left">
+      <div id="calendar-week"></div>
+      <div id="calendar-date" style="font-size: 48px;"></div>
+      <div id="calendar-solar"></div>
+      <div id="calendar-lunar"></div>
+    </div>
+    <div id="calendar-area-right">
+      <div id="calendar-main">
+      </div>
+    </div>
+

@@ -1,0 +1,20 @@
+{
+  "repository": " mc-sep/MC-Sep-Blog",
+  "branch": "main",
+  "message": "Site updated: {{ now(\"YYYY-MM-DD HH:mm:ss\") }}",
+  "cloudflare": {
+    "accountId": "",
+    "projectName": "",
+    "apiToken": "6244rewf3452f34t"
+  },
+  "edgeone": {
+    "projectName": "",
+    "apiToken": "6244rewf3452f34t",
+    "env": "production"
+  },
+  "deployType": "github",
+  "enabledPlatforms": [
+    "github"
+  ],
+  "lastDeployTime": ""
+}

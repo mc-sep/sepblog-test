@@ -1,0 +1,207 @@
+
+/* =============================================
+   液态玻璃全局参数（可在此统一调整效果）
+   ============================================= */
+:root {
+  --glass-bg: rgba(255, 255, 255, 0.12);       /* 玻璃底色透明度 */
+  --glass-border: rgba(255, 255, 255, 0.22);   /* 玻璃边框透明度 */
+  --glass-blur: 16px;                           /* 背景模糊强度 */
+  --glass-saturate: 180%;                       /* 背景色彩饱和度 */
+  --glass-shadow: 0 4px 24px rgba(0, 0, 0, 0.08); /* 柔和阴影 */
+  --glass-radius: 12px;                         /* 圆角大小 */
+}
+
+/* 暗色模式参数 */
+[data-theme="dark"] {
+  --glass-bg: rgba(30, 30, 35, 0.25);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-saturate: 120%;
+  --glass-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* =============================================
+   1. 顶部导航栏
+   ============================================= */
+#nav {
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)) !important;
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)) !important;
+  border-bottom: 1px solid var(--glass-border) !important;
+  box-shadow: var(--glass-shadow) !important;
+  background-color: transparent !important;
+}
+
+/* =============================================
+   2. 首页文章卡片
+   ============================================= */
+.recent-post-item {
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)) !important;
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)) !important;
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: var(--glass-shadow) !important;
+  border-radius: var(--glass-radius) !important;
+  overflow: hidden;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* 卡片悬浮轻微增强效果 */
+.recent-post-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12) !important;
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* =============================================
+   3. 侧边栏所有组件卡片
+   ============================================= */
+.card-widget {
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)) !important;
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)) !important;
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: var(--glass-shadow) !important;
+  border-radius: var(--glass-radius) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 侧边目录去重样式 */
+.toc {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* =============================================
+   4. 文章内页主体
+   ============================================= */
+#post {
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)) !important;
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)) !important;
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: var(--glass-shadow) !important;
+  border-radius: var(--glass-radius) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+/* =============================================
+   5. 评论区
+   ============================================= */
+#post-comment {
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)) !important;
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)) !important;
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: var(--glass-shadow) !important;
+  border-radius: var(--glass-radius) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+/* =============================================
+   6. 页脚
+   ============================================= */
+#footer {
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)) !important;
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)) !important;
+  border-top: 1px solid var(--glass-border) !important;
+  box-shadow: none;
+}
+
+/* =============================================
+   7. 搜索弹窗 / 模态框
+   ============================================= */
+.search-dialog,
+.modal {
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(20px) saturate(var(--glass-saturate)) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(var(--glass-saturate)) !important;
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.15) !important;
+  border-radius: var(--glass-radius) !important;
+}
+
+/* =============================================
+   8. 分页与通用按钮
+   ============================================= */
+.pagination .page-number,
+.pagination .prev,
+.pagination .next,
+.btn {
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(8px) saturate(var(--glass-saturate)) !important;
+  -webkit-backdrop-filter: blur(8px) saturate(var(--glass-saturate)) !important;
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+}
+
+.pagination .page-number.current {
+  background: rgba(var(--theme-color), 0.2) !important;
+  border-color: rgba(var(--theme-color), 0.4) !important;
+}
+
+/* =============================================
+   可选：液态玻璃流动高光效果
+   模拟 iOS 玻璃表面的反光流动感
+   ============================================= */
+.recent-post-item::before,
+.card-widget::before,
+#post::before,
+#post-comment::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 50%;
+  height: 1px;
+  background: linear-gradient(90deg, 
+    transparent, 
+    rgba(255, 255, 255, 0.6), 
+    transparent
+  );
+  opacity: 0;
+  pointer-events: none;
+  animation: glass-shine 8s ease-in-out infinite;
+}
+
+@keyframes glass-shine {
+  0%   { left: -50%; opacity: 0; }
+  20%  { opacity: 0.5; }
+  80%  { opacity: 0.5; }
+  100% { left: 150%; opacity: 0; }
+}
+
+/* 暗色模式下调低高光亮度 */
+[data-theme="dark"] .recent-post-item::before,
+[data-theme="dark"] .card-widget::before,
+[data-theme="dark"] #post::before,
+[data-theme="dark"] #post-comment::before {
+  background: linear-gradient(90deg, 
+    transparent, 
+    rgba(255, 255, 255, 0.2), 
+    transparent
+  );
+}
+
+/* =============================================
+   移动端性能优化
+   ============================================= */
+@media screen and (max-width: 768px) {
+  :root {
+    --glass-blur: 10px;
+  }
+  
+  /* 移动端关闭高光动画，降低GPU占用 */
+  .recent-post-item::before,
+  .card-widget::before,
+  #post::before,
+  #post-comment::before {
+    animation: none;
+    display: none;
+  }
+}
