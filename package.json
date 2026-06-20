@@ -38,7 +38,7 @@
     "hexo-theme-landscape": "^1.0.0",
     "hexo-tips": "^1.4.3",
     "hexo-wordcount": "^6.0.1",
-    "swpp-backends": "^2.3.12",
+    "swpp-backends": "^3.1.4",
     "undici": "^7.22.0"
   },
   "devDependencies": {
