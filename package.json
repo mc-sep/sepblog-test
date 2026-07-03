@@ -39,7 +39,7 @@
     "hexo-tips": "^1.4.3",
     "hexo-wordcount": "^6.0.1",
     "swpp-backends": "^2.3.12",
-    "undici": "^7.22.0"
+    "undici": "^8.6.0"
   },
   "devDependencies": {
     "compress": "^0.99.0",
