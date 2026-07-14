@@ -35,7 +35,7 @@
     "hexo-safego": "^2.2.2",
     "hexo-server": "^3.0.0",
     "hexo-solitude-tag": "^1.0.22",
-    "hexo-theme-landscape": "^1.0.0",
+    "hexo-theme-landscape": "^1.1.0",
     "hexo-tips": "^1.4.3",
     "hexo-wordcount": "^6.0.1",
     "swpp-backends": "^2.3.12",
