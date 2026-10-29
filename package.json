@@ -25,7 +25,7 @@
     "hexo-generator-searchdb": "^1.4.1",
     "hexo-generator-sitemap": "^3.0.1",
     "hexo-generator-tag": "^2.0.0",
-    "hexo-offline": "^3.0.0",
+    "hexo-offline": "^4.0.0",
     "hexo-offline-popup": "^1.0.3",
     "hexo-pro": "^2.0.0",
     "hexo-renderer-ejs": "^2.0.0",
